@@ -69,3 +69,4 @@ The plugin keeps processing in the background; reopen it from the slot to adjust
 Initial Audio Slice Eq is a product of Initial Audio. Windows and VST are trademarks of their respective owners. This page is an unofficial quick-start reference and is not affiliated with Initial Audio.
 
 <!-- m:994d49f4e6 -->
+
